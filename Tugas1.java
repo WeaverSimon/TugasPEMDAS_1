@@ -4,13 +4,13 @@ class Tugas1 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Masukkan Nilai Massa : ");
+        System.out.print("Masukkan Nilai Massa (kg) : ");
         int nilai_massa=input.nextInt();
 
-        System.out.print("Masukkan Nilai Kecepatan : ");
-        int nilai_kecepatan=input.nextInt();
+        System.out.print("Masukkan Nilai Kecepatan (m/s) : ");
+        int nilai_kecepatan=input.nextInt(); 
 
-        System.out.print("Masukkan Nilai Ketinggian : ");
+        System.out.print("Masukkan Nilai Ketinggian (m) : ");
         int nilai_tinggi=input.nextInt();
 
         int g=10;
