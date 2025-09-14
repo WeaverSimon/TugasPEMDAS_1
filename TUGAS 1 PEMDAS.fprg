@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="TUGAS 1 PEMDAS"/>
+        <attribute name="authors" value="Hype"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-14 10:11:44 PM"/>
+        <attribute name="created" value="SHlwZTtIWVBFOzIwMjUtMDktMTQ7MDg6Mjc6MTEgUE07MjAwMg=="/>
+        <attribute name="edited" value="SHlwZTtIWVBFOzIwMjUtMDktMTQ7MTA6MTE6NDQgUE07MjsyMTAz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="massa, kecepatan, tinggi, energikinetik, g, energipotensial, energimekanik" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan Nilai Massa : &quot;" newline="True"/>
+            <input variable="massa"/>
+            <output expression="&quot;Masukkan Nilai Kecepatan : &quot;" newline="True"/>
+            <input variable="kecepatan"/>
+            <output expression="&quot;Masukkan Nilai Ketinggian : &quot;" newline="True"/>
+            <input variable="tinggi"/>
+            <assign variable="g" expression="10"/>
+            <assign variable="energikinetik" expression="(massa*kecepatan*kecepatan)/2"/>
+            <assign variable="energipotensial" expression="massa*g*tinggi"/>
+            <assign variable="energimekanik" expression="energipotensial+energikinetik"/>
+            <output expression="&quot;Energi Potensial : &quot;&amp;energipotensial" newline="True"/>
+            <output expression="&quot;Energi Kinetik : &quot;&amp;energikinetik" newline="True"/>
+            <output expression="&quot;Energi Mekanik : &quot;&amp;energimekanik" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
